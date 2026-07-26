@@ -1,0 +1,141 @@
+    *{
+    margin: 0;
+    padding: 0;
+}
+.div{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 70px;
+}
+.bola  a{color: rgb(60, 0, 255);
+    text-decoration: none;
+}
+
+.bola li{
+     list-style: none;
+}
+.p{
+    display: flex;
+    justify-content: center;
+}
+
+.l{
+    color:red;
+}
+
+.qw{
+    background-color: yellow;
+    font-size: 20px;
+    border-radius: 50px;
+    margin: 2px;
+    padding: 2px;
+
+}
+.q{
+       background-color: yellow;
+    font-size: 19px;
+    border-radius: 50px;
+    margin: 4px;
+    padding: 2px; 
+}
+div  button {
+    border: none;
+    background-color:  rgb(113, 8, 211);
+    padding: 20px 35px;
+    color: white;
+    border-radius: 50px;
+}  
+.bola{
+    padding: 20px;
+}  
+.qw {
+    transition: .3s;
+    margin-top: 100px;
+}
+
+.qw:hover {
+    background-color: red;
+}
+
+.qw:active {
+    background-color: rgb(51, 255, 0);
+    color: black;
+}
+
+.qw::first-letter {
+    color: rgb(242, 131, 41);
+    font-size: 20px;
+}
+.q {
+    transition: .3s;
+}
+
+.q:hover {
+    /* background-color: rgb(9, 255, 0) */
+}
+
+.q:active {
+    /* background-color: aqua; */
+    color: black;
+}
+.q::first-letter {
+    color: rgb(242, 131, 41);
+    font-size: 20px;
+}
+  @media (max-width: 1287px) {
+    .div{
+        display: flex;
+        flex-wrap: wrap;
+        /* width: 1000px; */
+
+    }
+    .bola{
+        /* background: yellow; */
+        
+    }
+}
+
+ @media (max-width: 1287px) {
+    .div{
+        display: flex;
+        flex-wrap: wrap;
+        /* width: 1000px; */
+
+    }
+    .bola{
+
+    }
+}
+ @media (max-width: 1287px) {
+    .div{
+        display: flex;
+        flex-wrap: wrap;
+        /* width: 1000px; */
+
+    }
+    .bola{
+        /* background: yellow; */
+    }
+}
+ @media (max-width: 1287px) {
+    .div{
+        display: flex;
+        flex-wrap: wrap;
+        /* width: 1000px; */
+
+    }
+    .bola{
+        /* background: yellow; */
+    }
+}
+ @media (max-width: 1287px) {
+    .div{
+        display: flex;
+        flex-wrap: wrap;
+        /* width: 1000px; */
+
+    }
+    .bola{
+        /* background: yellow; */
+    }
+}
